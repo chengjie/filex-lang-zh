@@ -4,20 +4,22 @@ A community-maintained Simplified Chinese (`zh`) language pack for [filex](https
 
 ## Installation
 
-In the filex admin panel, choose Plugins → Apps → Install an app → GitHub repository, enter `chengjie/filex-lang-zh` and tag `v0.2.8`. Alternatively, upload the root `filex-app.json`. Select Chinese in your account's language settings after installation.
+In the filex admin panel, choose Plugins → Apps → Install an app → GitHub repository, enter `chengjie/filex-lang-zh` and tag `v0.2.11`. Alternatively, upload the root `filex-app.json`. Select Chinese in your account's language settings after installation.
 
 ## Compatibility and scope
 
-- Version **0.2.8**, validated against **filex v0.59.0 with filexnas extensions**: 7255/7255 applicable translation keys, zero validation errors or warnings. This count describes that exact source baseline; it is not a coverage claim for later filex releases.
+- Version **0.2.11**, validated against **filex v0.67.0 with filexnas extensions**: 7976/7976 applicable translation keys, zero validation errors or warnings. This count describes that exact source baseline; it is not a coverage claim for later filex releases.
 - Covers the explorer, administration, public pages, server messages and notifications exposed by the host catalogue.
 - Can also be installed on stock filex. Additional filexnas-only keys are ignored there. Missing strings in newer versions fall back to English.
 - Does not translate third-party app menus (Office editor, draw.io, etc.) or native desktop menus.
 - Uses locale `zh`; filex also matches saved `zh-CN` and `zh-Hans` preferences. This pack contains Simplified Chinese, not a separate Traditional Chinese translation.
 - The stable app ID remains `filexnas-lang-zh` so existing installations can upgrade without installing a second Chinese pack.
 
-## Changes in 0.2.8
+## Changes in 0.2.11
 
-Compared with the previous public release 0.2.0, adds 188 translation keys and updates five existing translations, with no removed keys. Covers bot protection, connection security settings, server messages and filexnas organization and permission screens. Complete coverage, placeholder, syntax and plural checks pass with zero errors or warnings. No new permissions or executable code. This release does not deploy or upgrade your filex server.
+Compared with 0.2.8, this release adds 725 strings, revises 14 and removes four obsolete keys. It updates translations for app management, templates, account setup, storage, uploads and server messages.
+
+All 7,976 applicable strings in filex v0.67.0 with filexnas extensions are covered. Syntax, placeholder and plural checks passed without warnings. Stock filex ignores extension-only keys. The pack keeps the same app ID and requests no permissions.
 
 ## Version numbering
 
